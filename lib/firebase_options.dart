@@ -41,9 +41,9 @@ class DefaultFirebaseOptions {
   }
 
   static const FirebaseOptions web = FirebaseOptions(
-    apiKey: 'AIzaSyDQutb_il8wv2r2jI4LuDmap33vFaZJwQM',
-    appId: '1:90682575394:web:73f7bd65d08ffdb8fd587b',
-    messagingSenderId: '90682575394',
+    apiKey: '',
+    appId: '',
+    messagingSenderId: '',
     projectId: 'smart-iot-d1888',
     authDomain: 'smart-iot-d1888.firebaseapp.com',
     databaseURL: 'https://smart-iot-d1888-default-rtdb.firebaseio.com',
@@ -52,17 +52,17 @@ class DefaultFirebaseOptions {
   );
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyC4rUPIEyZx7IzbTq4mwYncVgP1Z6EDCDA',
-    appId: '1:90682575394:android:4b5b522c50bc486afd587b',
-    messagingSenderId: '90682575394',
+    apiKey: '',
+    appId: '',
+    messagingSenderId: '',
     projectId: 'smart-iot-d1888',
     databaseURL: 'https://smart-iot-d1888-default-rtdb.firebaseio.com',
     storageBucket: 'smart-iot-d1888.firebasestorage.app',
   );
 
   static const FirebaseOptions ios = FirebaseOptions(
-    apiKey: 'AIzaSyCtoIjvo4-i5DfxEI251xLitqWxq3IgQuc',
-    appId: '1:90682575394:ios:ab9e57c9e77dac81fd587b',
+    apiKey: '',
+    appId: '1',
     messagingSenderId: '90682575394',
     projectId: 'smart-iot-d1888',
     databaseURL: 'https://smart-iot-d1888-default-rtdb.firebaseio.com',
@@ -71,9 +71,9 @@ class DefaultFirebaseOptions {
   );
 
   static const FirebaseOptions macos = FirebaseOptions(
-    apiKey: 'AIzaSyCtoIjvo4-i5DfxEI251xLitqWxq3IgQuc',
-    appId: '1:90682575394:ios:ab9e57c9e77dac81fd587b',
-    messagingSenderId: '90682575394',
+    apiKey: '',
+    appId: '',
+    messagingSenderId: '4',
     projectId: 'smart-iot-d1888',
     databaseURL: 'https://smart-iot-d1888-default-rtdb.firebaseio.com',
     storageBucket: 'smart-iot-d1888.firebasestorage.app',
@@ -81,14 +81,14 @@ class DefaultFirebaseOptions {
   );
 
   static const FirebaseOptions windows = FirebaseOptions(
-    apiKey: 'AIzaSyDQutb_il8wv2r2jI4LuDmap33vFaZJwQM',
-    appId: '1:90682575394:web:650dc5e8389e41d8fd587b',
-    messagingSenderId: '90682575394',
+    apiKey: '',
+    appId: '',
+    messagingSenderId: '',
     projectId: 'smart-iot-d1888',
     authDomain: 'smart-iot-d1888.firebaseapp.com',
     databaseURL: 'https://smart-iot-d1888-default-rtdb.firebaseio.com',
     storageBucket: 'smart-iot-d1888.firebasestorage.app',
-    measurementId: 'G-QEZH401PRF',
+    measurementId: '',
   );
 
 }
